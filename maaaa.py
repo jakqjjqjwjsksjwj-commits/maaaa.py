@@ -183,7 +183,7 @@ def main_inline_keyboard(uid):
 def get_main_menu_text(user_id):
     return (
         f"{em(EMOJI_FIRE, '🔥')} <b>WELCOME TO BLINKIT & BHARAT TAXI HUNTER</b> {em(EMOJI_FIRE, '🔥')}\n\n"
-        f"❤️ <b>Made with love by <a href='https://t.me/ayushhxsingh'>@ayushhxsingh</a></b>"
+        f"❤️ <b>Made with love by <a href='https://t.me/carderwho'>@carderwho</a></b>"
     )
 
 def admin_panel_text():
